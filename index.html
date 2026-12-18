@@ -55,7 +55,7 @@ figcaption{padding:10px 14px;font-size:14px;font-weight:600}
       <p class="lead">Terima kasih kerana sentiasa menjadi tempat kami bersandar, dan anak yang tidak pernah jemu menjaga ma dan abah.</p>
       <button id="song" type="button" aria-pressed="false">Mainkan lagu Hari Jadi</button>
     </div>
-    <div class="frame"><img src="img/4.jpg" alt="Cik Ani bersama ma di Masjidil Haram"><span>Di Masjidil Haram</span></div>
+    <div class="frame"><img src="4.jpg" alt="Cik Ani bersama ma di Masjidil Haram"><span>Di Masjidil Haram</span></div>
   </div>
 </header>
 
@@ -94,7 +94,7 @@ figcaption{padding:10px 14px;font-size:14px;font-weight:600}
 <script>
 {
   const pics=[["1","Bersedia ke Tanah Suci bersama abah"],["2","Dalam penerbangan bersama ma"],["3","Menjaga ma di Masjidil Haram"],["4","Di Masjidil Haram"],["5","Di Masjid Nabawi"]];
-  document.getElementById('grid').innerHTML=pics.map(([n,t])=>`<figure><img src="img/${n}.jpg" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join('');
+  document.getElementById('grid').innerHTML=pics.map(([n,t])=>`<figure><img src="${n}.jpg" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join('');
   const N={G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99};
   const tune=[["G4",.75],["G4",.25],["A4",1],["G4",1],["C5",1],["B4",2],["G4",.75],["G4",.25],["A4",1],["G4",1],["D5",1],["C5",2],["G4",.75],["G4",.25],["G5",1],["E5",1],["C5",1],["B4",1],["A4",2],["F5",.75],["F5",.25],["E5",1],["C5",1],["D5",1],["C5",3]];
   const b=document.getElementById('song');
